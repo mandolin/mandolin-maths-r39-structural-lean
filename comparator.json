@@ -1,0 +1,7 @@
+{
+  "challenge_module":"Challenge",
+  "solution_module":"Solution",
+  "theorem_names":["R39Platform.no36"],
+  "definition_names":["R39Platform.RootBlack","R39Platform.PublishedBounds"],
+  "permitted_axioms":["propext","Classical.choice","Quot.sound"]
+}

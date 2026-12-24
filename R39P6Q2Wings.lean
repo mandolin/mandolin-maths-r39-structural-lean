@@ -1,4 +1,7 @@
-import R39P6Q2Roster
+module
+public import R39P6Q2Roster
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot

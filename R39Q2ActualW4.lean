@@ -1,4 +1,7 @@
-import R39Q2RedW3
+module
+public import R39Q2RedW3
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39RootBudget R39LayerThree R39RootActual R39CrossActual R39Skeleton

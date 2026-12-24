@@ -1,5 +1,8 @@
-import R39P5CapacitySlots
-import R39LowRootP56
+module
+public import R39P5CapacitySlots
+public import R39LowRootP56
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39StarTop R39P56Support R39P56Root R39P56Tags R39BOneOverlap
@@ -59,11 +62,11 @@ theorem p5_build_right_capacity (u v : V) (E : Vert ↪ V) (C : Finset (Slot×Sl
   refine ⟨⟨E,i,j,hij,p,q,t,slots,z,rfl,⟨hn,huz,hzv,huq⟩,hsetup,hA,?_,?_,?_,?_⟩⟩
   · intro x
     rw [T]
-    simp [Finset.mem_map]
+    simp [Finset.mem_map] <;> rfl
   · rw [tagCol,col1]
-    simp [leftEmbedding]
+    simp [leftEmbedding] <;> rfl
   · rw [tagCol,col2]
-    simp [leftEmbedding]
+    simp [leftEmbedding] <;> rfl
   · intro x hx hx'
     rw [tagCol,cols x hx hx']
     rfl

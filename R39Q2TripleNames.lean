@@ -1,4 +1,7 @@
-import R39Q2EqEight
+module
+public import R39Q2EqEight
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39LayerThree R39RootBudget

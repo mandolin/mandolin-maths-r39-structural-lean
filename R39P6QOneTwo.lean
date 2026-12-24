@@ -1,4 +1,7 @@
-import R39P6QZeroReal
+module
+public import R39P6QZeroReal
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39P56Root R39P56RootEntry R39P56Support R39P56Singleton R39P56Tags

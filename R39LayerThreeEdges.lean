@@ -1,5 +1,8 @@
-import R39LayerThree
-import R39P56RootEntry
+module
+public import R39LayerThree
+public import R39P56RootEntry
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39LayerThree

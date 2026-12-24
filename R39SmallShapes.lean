@@ -1,5 +1,8 @@
-import R39MatchingActual
-import Mathlib.Data.Fintype.EquivFin
+module
+public import R39MatchingActual
+public import Mathlib.Data.Fintype.EquivFin
+@[expose] public section
+
 
 namespace R39SmallShapes
 variable {V : Type*} [Fintype V] [DecidableEq V]

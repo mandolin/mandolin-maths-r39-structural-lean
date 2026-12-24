@@ -1,5 +1,8 @@
-import R39MuNames
-import R39SmallShapes
+module
+public import R39MuNames
+public import R39SmallShapes
+@[expose] public section
+
 
 namespace R39MuIndexedCore
 open R39MuNames R39ActualSixIndex

@@ -1,4 +1,7 @@
-import R39EightOverlap
+module
+public import R39EightOverlap
+@[expose] public section
+
 
 namespace R39EightGeometry
 open R39EightCapacities

@@ -1,5 +1,8 @@
-import R39EightMaster
-import R39Appendix
+module
+public import R39EightMaster
+public import R39Appendix
+@[expose] public section
+
 
 namespace R39P56Tags
 variable {V : Type*} [Fintype V] [LinearOrder V]

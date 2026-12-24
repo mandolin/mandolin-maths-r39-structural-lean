@@ -1,5 +1,8 @@
-import R39MuConnection
-import R39SmallShapes
+module
+public import R39MuConnection
+public import R39SmallShapes
+@[expose] public section
+
 
 namespace R39EightCapacities
 variable {V : Type*} [Fintype V] [LinearOrder V]

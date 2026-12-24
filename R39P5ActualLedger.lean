@@ -1,5 +1,8 @@
-import R39P5ActualQZero
-import R39P6ActualLedger
+module
+public import R39P5ActualQZero
+public import R39P6ActualLedger
+@[expose] public section
+
 namespace R39SelectedRoot
 open R39StarTop R39P56Root R39P56Tags R39P56Support R39P56Singleton R39P56RootEntry
 open R39LowClassification R39MuNames R39LayerThree R39RootBudget R39RootActual R39CrossActual

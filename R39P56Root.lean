@@ -1,6 +1,9 @@
-import R39P56Support
-import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+public import R39P56Support
+public import Mathlib.Algebra.BigOperators.Group.Finset.Sigma
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+@[expose] public section
+
 
 namespace R39P56Root
 open R39P56Support

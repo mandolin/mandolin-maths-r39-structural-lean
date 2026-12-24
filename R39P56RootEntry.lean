@@ -1,5 +1,8 @@
-import R39P56Rows
-import R39P56Bind
+module
+public import R39P56Rows
+public import R39P56Bind
+@[expose] public section
+
 namespace R39P56RootEntry
 open R39P56Root R39P56Rows R39P56Tags R39P56Support
 variable {V : Type*} [Fintype V] [LinearOrder V]

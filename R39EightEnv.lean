@@ -1,4 +1,7 @@
-import R39EightDeg
+module
+public import R39EightDeg
+@[expose] public section
+
 
 namespace R39EightEnv
 open R39MuNames R39LowClassification R39MatchingActual R39EightCapacities

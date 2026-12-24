@@ -1,5 +1,8 @@
-import R39Q2ActualTripleNames
-import R39Q1TripleRow
+module
+public import R39Q2ActualTripleNames
+public import R39Q1TripleRow
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39StarTop R39P56Tags R39P56Support R39P56Root R39SelectedRoot
 variable {V : Type} [Fintype V] [LinearOrder V]

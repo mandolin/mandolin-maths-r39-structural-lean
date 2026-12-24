@@ -1,5 +1,8 @@
-import R39FiveCard
-import R39FiveExtract
+module
+public import R39FiveCard
+public import R39FiveExtract
+@[expose] public section
+
 
 namespace R39FiveShapes
 open R39Appendix R39RootBudget R39LayerThree R39RootActual R39Skeleton R39CrossActual

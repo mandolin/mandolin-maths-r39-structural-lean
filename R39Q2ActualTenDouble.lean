@@ -1,6 +1,9 @@
-import R39Q2AuxCount
-import R39Q2SupportCount
-import Mathlib.Data.Fintype.BigOperators
+module
+public import R39Q2AuxCount
+public import R39Q2SupportCount
+public import Mathlib.Data.Fintype.BigOperators
+@[expose] public section
+
 
 namespace R39ActualTenDouble
 variable {V : Type} [LinearOrder V]

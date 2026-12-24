@@ -1,5 +1,8 @@
-import R39P5End
-import R39Q2SupportedWings
+module
+public import R39P5End
+public import R39Q2SupportedWings
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support
 variable {V : Type} [Fintype V] [LinearOrder V]

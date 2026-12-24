@@ -1,6 +1,9 @@
-import R39EightReduce
-import R39EightLayout
-import R39ActualRange
+module
+public import R39EightReduce
+public import R39EightLayout
+public import R39ActualRange
+@[expose] public section
+
 
 namespace R39EightMaster
 open R39MuNames R39LowClassification R39EightTwoExtras

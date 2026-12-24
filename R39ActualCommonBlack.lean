@@ -1,7 +1,10 @@
-import Mathlib.Data.Fin.Tuple.Basic
-import Mathlib.Data.Fintype.Card
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+module
+public import Mathlib.Data.Fin.Tuple.Basic
+public import Mathlib.Data.Fintype.Card
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Algebra.BigOperators.Group.Finset.Basic
+@[expose] public section
+
 
 namespace R39RootActual
 
@@ -38,13 +41,15 @@ theorem black_subtype_reduce (R : V → V → Prop) (sym : ∀ a b, R a b ↔ R 
     refine Fin.cases ?_ (fun j => ?_) j
     · intro hn; exact False.elim (hn rfl)
     · intro _ hr
-      exact False.elim ((f j).property.2 ((sym x (f j).val).mp (by simpa [e] using hr)))
+      change R x (f j).val at hr
+      exact False.elim ((f j).property.2 ((sym x (f j).val).mp hr))
   · intro j
     refine Fin.cases ?_ (fun j => ?_) j
     · intro _ hr
-      exact False.elim ((f i).property.2 (by simpa [e] using hr))
+      change R (f i).val x at hr
+      exact False.elim ((f i).property.2 hr)
     · intro hn hr
-      exact ⟨i,j,fun h => hn (congrArg Fin.succ h),by simpa [e] using hr⟩
+      exact ⟨i,j,fun h => hn (congrArg Fin.succ h),by change R (f i).val (f j).val at hr; exact hr⟩
 
 theorem common_black_no_independent7 (R : V → V → Prop)
     (sym : ∀ a b, R a b ↔ R b a) (r : V) (x : {z : V // IsBlackFrom R r z})
@@ -83,7 +88,8 @@ theorem actual_root_black_card (r : V)
   have heq : (Finset.univ.filter (fun y : V => ¬ (y = r ∨ R y r))) =
       (Finset.univ.filter (fun y : V => IsBlackFrom R r y)) := by
     ext y
-    simp [IsBlackFrom,not_or]
+    rw [Finset.mem_filter, Finset.mem_filter]
+    simp only [Finset.mem_univ,true_and,IsBlackFrom,not_or]
   rw [heq] at hsum
   change s.card=8 at hr
   omega
@@ -110,7 +116,8 @@ theorem red_black_vertex_census (r : V) (irr : ¬ R r r) :
   have heq : (Finset.univ.filter (fun y : V => ¬ (y = r ∨ R y r))) =
       (Finset.univ.filter (fun y : V => IsBlackFrom R r y)) := by
     ext y
-    simp [IsBlackFrom,not_or]
+    rw [Finset.mem_filter, Finset.mem_filter]
+    simp only [Finset.mem_univ,true_and,IsBlackFrom,not_or]
   rw [heq] at hsum
   exact hsum
 

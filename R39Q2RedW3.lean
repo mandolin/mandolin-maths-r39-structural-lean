@@ -1,4 +1,7 @@
-import R39Q2BlackW3
+module
+public import R39Q2BlackW3
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39Skeleton

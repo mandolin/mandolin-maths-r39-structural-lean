@@ -1,4 +1,7 @@
-import R39StarSlot
+module
+public import R39StarSlot
+@[expose] public section
+
 
 namespace R39StarSlot
 open R39LowClassification R39EightTwoExtras R39MuStraight

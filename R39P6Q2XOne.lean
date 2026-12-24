@@ -1,4 +1,7 @@
-import R39P6QOneTwo
+module
+public import R39P6QOneTwo
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39StarTop R39P56Root R39P56Tags R39P56Support R39P56Singleton R39RootBudget R39Skeleton R39CrossActual

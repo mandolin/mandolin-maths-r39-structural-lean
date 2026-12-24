@@ -1,6 +1,9 @@
-import R39ActualCommonBlack
-import R39Label56Subtype
-import R39Slack0600
+module
+public import R39ActualCommonBlack
+public import R39Label56Subtype
+public import R39Slack0600
+@[expose] public section
+
 
 namespace R39CrossActual
 open scoped BigOperators

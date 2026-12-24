@@ -1,5 +1,8 @@
-import R39FiveAdj
-import R39PinnedFinsetSort
+module
+public import R39FiveAdj
+public import R39PinnedFinsetSort
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39FiveShapes

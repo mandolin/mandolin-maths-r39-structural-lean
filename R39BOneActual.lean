@@ -1,5 +1,8 @@
-import R39BOneOverlap
-import R39MuConnection
+module
+public import R39BOneOverlap
+public import R39MuConnection
+@[expose] public section
+
 
 namespace R39BOneActual
 open R39RootActual R39RootBudget R39CrossActual R39Skeleton R39MuNames

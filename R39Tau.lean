@@ -1,6 +1,9 @@
-import R39ActualRange
-import Mathlib.Tactic.NormNum
-import Mathlib.Algebra.BigOperators.Ring.Finset
+module
+public import R39ActualRange
+public import Mathlib.Tactic.NormNum
+public import Mathlib.Algebra.BigOperators.Ring.Finset
+@[expose] public section
+
 namespace R39Tau
 open scoped BigOperators
 open R39RootActual R39RootBudget R39CrossActual R39Range
@@ -105,7 +108,14 @@ theorem actual_tau_retained_identity (r : V)
   have hrest : (∑ a : RootBlack R r, ∑ b : RootBlack R r,
       if inside R r a b ∧ (a ≠ x ∧ ¬inside R r a x) ∧ (b ≠ x ∧ ¬inside R r b x)
       then (1:ℕ) else 0)=2*retainedRedEdgeCount (inside R r) x :=
-    actual_retained_directed_twice (inside R r) x hs (fun a => irr a.val)
+    by
+      convert actual_retained_directed_twice (inside R r) x hs (fun a => irr a.val) using 1
+      apply Finset.sum_congr rfl
+      intro a ha
+      apply Finset.sum_congr rfl
+      intro b hb
+      congr 1
+      all_goals exact Subsingleton.elim _ _
   rw [hwhole,hrest,h_del] at hstep
   have hsum : (∑ a ∈ Q,D a)+tau R r x=8*Q.card := by
     change (∑ a ∈ Q,D a)+(∑ a ∈ Q,l a)=8*Q.card
@@ -146,9 +156,11 @@ theorem actual_tau_point_floor (r : V)
   let L := actualLabel R r x
   let A := inside R r
   let S := Finset.univ.filter (fun y : RootBlack R r => retainedPred A x y)
-  have hc : S.card=18+L := actual_retained_card A x L (irr x.val)
-    (actual_root_black_card R r h36 (irr r) (reg r))
-    (actual_degree_add_label R r sym reg x)
+  have hc : S.card=18+L := by
+    unfold S
+    convert actual_retained_card A x L (irr x.val)
+      (actual_root_black_card R r h36 (irr r) (reg r))
+      (actual_degree_add_label R r sym reg x) using 1 <;> congr 1 <;> ext y <;> rw [Finset.mem_filter, Finset.mem_filter] <;> rfl
   let e : {y : RootBlack R r // y∈S} ↪ {y : RootBlack R r // retainedPred A x y} :=
     ⟨fun y => ⟨y.val,(Finset.mem_filter.mp y.property).2⟩,
       fun _ _ h => Subtype.ext (congrArg (fun z : {y : RootBlack R r // retainedPred A x y} => z.val) h)⟩

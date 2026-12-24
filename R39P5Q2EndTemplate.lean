@@ -1,7 +1,10 @@
-import R39P5Q2ShapeStrong
-import R39P5Q2TSupport
-import R39Q2AuxCount
-import R39Q2SupportCount
+module
+public import R39P5Q2ShapeStrong
+public import R39P5Q2TSupport
+public import R39Q2AuxCount
+public import R39Q2SupportCount
+@[expose] public section
+
 open scoped BigOperators Classical
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot

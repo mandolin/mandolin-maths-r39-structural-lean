@@ -1,4 +1,7 @@
-import R39MatchingActual
+module
+public import R39MatchingActual
+@[expose] public section
+
 namespace R39StarP4Actual
 variable {V : Type*} [DecidableEq V]
 

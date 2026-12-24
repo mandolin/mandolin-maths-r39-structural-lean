@@ -1,4 +1,7 @@
-import R39EightCore
+module
+public import R39EightCore
+@[expose] public section
+
 
 namespace R39EightBad
 open R39MuNames R39LowClassification R39MuStraight R39EightCore R39EightCapacities

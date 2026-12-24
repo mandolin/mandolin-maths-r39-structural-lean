@@ -1,5 +1,8 @@
-import R39P6Q1OneAux
-import R39Q1RowOmitTriple
+module
+public import R39P6Q1OneAux
+public import R39Q1RowOmitTriple
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot

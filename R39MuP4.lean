@@ -1,4 +1,7 @@
-import R39MuStraight
+module
+public import R39MuStraight
+@[expose] public section
+
 
 namespace R39MuP4
 open R39MuNames R39LowClassification R39MuStraight
@@ -47,8 +50,9 @@ theorem actual_case_p4_no (E : Vert ↪ V) (i j : Fin 6) (hij : i≠j)
     have hne' : J k≠J k' := fun h => hne (J.injective h)
     cases B <;> cases C <;> simp [Adj,Finset.mem_insert,Prod.mk.injEq,hne',Ne.symm hne',hx,
       Ne.symm (hx k).1,Ne.symm (hx k').1]
-  have hm (k : Fin 4) : R (e (k,false)) (e (k,true)) :=
-    (edge _ _).mpr (by simp [Adj,Finset.mem_insert])
+  have hm (k : Fin 4) : R (e (k,false)) (e (k,true)) := by
+    change R (E (some (J k),false)) (E (some (J k),true))
+    exact (edge _ _).mpr (by simp [Adj,Finset.mem_insert])
   have hwe (w : V) (hw : w∈W) (k : Fin 4) (B : Bool) : w≠e (k,B) := wOut _ hw _
   have cap : (W.filter (fun w => R w a ∧ R w d)).card≤3 := by
     have hne : a≠d := fun h => by

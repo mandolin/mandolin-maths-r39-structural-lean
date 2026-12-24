@@ -1,6 +1,9 @@
-import R39Skeleton
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fintype.BigOperators
+module
+public import R39Skeleton
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.BigOperators
+@[expose] public section
+
 open scoped BigOperators
 namespace R39MatchingGeometry
 variable {W : Type*} [Fintype W] [DecidableEq W]

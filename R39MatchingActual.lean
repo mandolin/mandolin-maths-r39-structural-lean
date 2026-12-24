@@ -1,6 +1,9 @@
-import R39Skeleton
-import Mathlib.Data.Fintype.Sum
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
+module
+public import R39Skeleton
+public import Mathlib.Data.Fintype.Sum
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39MatchingActual
@@ -133,7 +136,11 @@ theorem side_card_cap (u v : V) (e : Fin 7 × Bool ↪ V)
     intro z hz
     obtain ⟨i,hi,rfl⟩ := Finset.mem_map.mp hz
     refine Finset.mem_filter.mpr ⟨Finset.mem_univ _, ?_, (Finset.mem_filter.mp hi).2⟩
-    cases b <;> simp_all [a,f,(hside i).1,(hside i).2]
+    cases b
+    · change R u (e (i,false))
+      exact (hside i).1
+    · change R v (e (i,true))
+      exact (hside i).2
   have ha : a ∈ ({u,v} : Finset V) := by cases b <;> simp [a]
   have hh := (Finset.card_le_card hs).trans (hcap w a ha)
   simpa only [Finset.card_map] using hh

@@ -1,5 +1,8 @@
-import R39P56Singleton
-import R39Appendix
+module
+public import R39P56Singleton
+public import R39Appendix
+@[expose] public section
+
 
 namespace R39BOneTargets
 open R39Skeleton R39CrossActual R39RootActual R39RootBudget

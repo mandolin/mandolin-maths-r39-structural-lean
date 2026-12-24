@@ -1,4 +1,7 @@
-import R39MatchingActual
+module
+public import R39MatchingActual
+@[expose] public section
+
 
 namespace R39LowClassification
 variable {E V : Type*} [DecidableEq E] [DecidableEq V]

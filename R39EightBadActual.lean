@@ -1,5 +1,8 @@
-import R39EightEnv
-import R39EightBad
+module
+public import R39EightEnv
+public import R39EightBad
+@[expose] public section
+
 
 namespace R39EightBadActual
 open R39MuNames R39LowClassification R39MuStraight R39EightEnv R39EightCapacities

@@ -368,13 +368,13 @@ lemma OrderEmbedding.range_eq_iff
   let ef := (f.strictMono.strictMonoOn .univ).orderIso
   let eg := (g.strictMono.strictMonoOn .univ).orderIso
   let i : f '' .univ ≃o g '' .univ :=
-    { __ := Equiv.setCongr (by simpa using h)
-      map_rel_iff' := by rfl }
+    Set.orderIsoOfEq _ _ (by simpa using h)
   have : (ef.trans i).trans eg.symm = .refl _ := by
     exact Subsingleton.elim _ _
   ext x
-  simpa only [OrderIso.trans_apply, OrderIso.apply_symm_apply, OrderIso.refl_apply, Subtype.ext_iff]
-    using congr(eg ($this ⟨x, Set.mem_univ x⟩))
+  have heq := congr(eg ($this ⟨x, Set.mem_univ x⟩))
+  simp only [OrderIso.trans_apply, OrderIso.apply_symm_apply, OrderIso.refl_apply, Subtype.ext_iff, i, Set.orderIsoOfEq_apply] at heq
+  with_unfolding_all exact heq
 
 lemma OrderHom.range_eq_iff {α β : Type*} [LinearOrder α] [PartialOrder β]
     [Finite α] {f g : α →o β}

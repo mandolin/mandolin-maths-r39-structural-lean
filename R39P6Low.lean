@@ -1,5 +1,8 @@
-import R39P56Singleton
-import R39TenDouble
+module
+public import R39P56Singleton
+public import R39TenDouble
+@[expose] public section
+
 namespace R39P6Low
 open R39P56Singleton R39TenDouble R39P56RootEntry R39P56Root R39P56Tags
 variable {V : Type*} [Fintype V] [LinearOrder V]

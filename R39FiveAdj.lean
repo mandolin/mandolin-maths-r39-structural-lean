@@ -1,4 +1,7 @@
-import R39FiveEncode
+module
+public import R39FiveEncode
+@[expose] public section
+
 
 namespace R39FiveShapes
 

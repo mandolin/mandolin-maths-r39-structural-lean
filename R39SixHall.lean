@@ -1,5 +1,8 @@
-import R39MatchingActual
-import R39PinnedHallFinite
+module
+public import R39MatchingActual
+public import R39PinnedHallFinite
+@[expose] public section
+
 namespace R39SixHall
 variable {V : Type*} [DecidableEq V]
 variable (R : V → V → Prop) [DecidableRel R]

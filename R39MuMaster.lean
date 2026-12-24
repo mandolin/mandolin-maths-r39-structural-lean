@@ -1,7 +1,10 @@
-import R39MuBridge
-import R39MuP3
-import R39MuP4
-import R39MuCapacity
+module
+public import R39MuBridge
+public import R39MuP3
+public import R39MuP4
+public import R39MuCapacity
+@[expose] public section
+
 
 namespace R39MuMaster
 open R39MuNames R39LowClassification R39MuStraight

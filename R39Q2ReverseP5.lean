@@ -1,6 +1,9 @@
-import R39Q2ReverseMuEight
-import R39Q2OrientedMu
-import R39P6QZeroReal
+module
+public import R39Q2ReverseMuEight
+public import R39Q2OrientedMu
+public import R39P6QZeroReal
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot
 open R39LayerThree R39StarTop R39RootActual R39CrossActual R39RootBudget R39Skeleton

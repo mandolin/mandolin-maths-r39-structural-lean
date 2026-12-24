@@ -1,7 +1,10 @@
-import R39MatchingActual
-import R39ActualSixIndex
-import R39LowClassification
-import Mathlib.Data.Fintype.EquivFin
+module
+public import R39MatchingActual
+public import R39ActualSixIndex
+public import R39LowClassification
+public import Mathlib.Data.Fintype.EquivFin
+@[expose] public section
+
 
 namespace R39MuNames
 open R39ActualSixIndex

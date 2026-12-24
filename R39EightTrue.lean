@@ -1,5 +1,8 @@
-import R39EightTwoExtras
-import R39MuBridge
+module
+public import R39EightTwoExtras
+public import R39MuBridge
+@[expose] public section
+
 
 namespace R39EightTrue
 open R39LowClassification R39EightTwoExtras

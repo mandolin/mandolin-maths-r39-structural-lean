@@ -1,5 +1,8 @@
-import R39MatchingActual
-import Mathlib.Data.Finset.Prod
+module
+public import R39MatchingActual
+public import Mathlib.Data.Finset.Prod
+@[expose] public section
+
 
 namespace R39ActualSixIndex
 variable {V : Type*} [DecidableEq V]

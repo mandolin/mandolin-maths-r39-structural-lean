@@ -1,0 +1,88 @@
+version: "v0.4"
+project:
+  name: "R(3,9) upper bound: rooted structural proof"
+  description: >-
+    Lean verification of an alternative structural exclusion of a 36-vertex
+    triangle-free Ramsey counterexample, conditional on six stated
+    lower-order numerical bounds. The 36-vertex argument does not require
+    computer-assisted search or enumeration.
+  authors: ["Mite Wang"]
+  license: "Apache-2.0"
+  responsible_maintainers: ["Mite Wang"]
+classification:
+  arxiv: ["math.CO", "math.LO"]
+  msc2020: ["05C55", "05D10", "03B35"]
+sources:
+  - title: "A Rooted Structural Proof of the 36-Vertex Ramsey Upper Bound"
+    authors: ["Mite Wang"]
+    id: "hexagon:2612.06452v1"
+    type: "preprint"
+    location: "https://hexagonmath.org/2612.06452v1"
+    relationship: "formalizes"
+    author_endorsement: "participated"
+    note: "Formalizes the published implication from stated lower-order inputs, not a first proof of the Ramsey number."
+  - title: "On the Ramsey numbers R(3,8) and R(3,9)"
+    authors: ["C. M. Grinstead", "S. M. Roberts"]
+    id: "10.1016/0095-8956(82)90055-7"
+    location: "https://doi.org/10.1016/0095-8956(82)90055-7"
+    type: "article"
+    relationship: "background"
+    note: "Historical result and comparison route, not reproduced here."
+  - title: "The value of the Ramsey number R(3,8)"
+    authors: ["B. D. McKay", "Zhang Ke Min"]
+    location: "https://users.cecs.anu.edu.au/~bdm/papers/McKayRamsey_R38.pdf"
+    type: "article"
+    relationship: "background"
+status:
+  scope: >-
+    Formalizes the implication excluding a 36-vertex triangle-free graph
+    with independence number at most 8, assuming R(3,7) <= 23,
+    R(3,8) <= 28, and the four scoped lower-order edge-count bounds
+    37, 44, 51, 59 on 19, 20, 21, 22 vertices respectively. The six
+    historical inputs and the 35-vertex lower-bound witness are not
+    reproved. The exact hypotheses are in Challenge.lean.
+  sorry_count: 0
+  sorry_in_definitions: 0
+  axioms: ["propext", "Classical.choice", "Quot.sound"]
+  main_results:
+    - declaration: "R39Platform.no36"
+      file: "Solution.lean"
+      sorry_count: 0
+      axioms: ["propext", "Classical.choice", "Quot.sound"]
+      comparator_config: "comparator.json"
+automation:
+  methods:
+    - method: "agent"
+      models: ["OpenAI ChatGPT 6.2", "OpenAI Codex"]
+      framework: "ChatGPT and Codex"
+      tool_setup: >-
+        AI-assisted proof refinement, source consultation, Lean construction,
+        migration, and repeated independent local compiler and statement checks.
+      cost:
+        spend_usd: "subscription-based; exact allocation not tracked"
+        hardware: "local Windows machines"
+  notes: >-
+    The author supplied the structural proof direction and reviewed the
+    mathematical exposition. AI assisted in refinement, checking and Lean
+    verification. The Palomar adaptation is on a separate branch.
+fidelity:
+  divergences: >-
+    The explicit lower-order input bounds are hypotheses rather than proved
+    here, as in the preprint's scoped formalization. The 35-vertex witness
+    is outside scope. No other known mathematical divergence.
+review:
+  status: "self-assessed"
+  notes: >-
+    The author reviewed the manuscript; the adaptation locally compiled
+    all 145 Lean modules at Lean 4.35.0 and matched the explicit challenge
+    and solution theorem types and exported definitions. The target axiom
+    audit contains only standard Lean axioms. This is not external peer review.
+alignment:
+  namespace: "R39Platform"
+  statements:
+    - source: "Main theorem of hexagon:2612.06452v1, under the stated six inputs"
+      lean: "R39Platform.no36"
+      module: "Solution"
+      status: "proved"
+      note: "Challenge.lean declares the matching public proposition and two definitions."
+acknowledgements: "Lean, Mathlib, the cited Ramsey literature, and OpenAI ChatGPT and Codex."

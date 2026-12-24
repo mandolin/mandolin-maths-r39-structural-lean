@@ -1,4 +1,7 @@
-import R39FiveShapes
+module
+public import R39FiveShapes
+@[expose] public section
+
 
 namespace R39FiveShapes
 

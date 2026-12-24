@@ -1,5 +1,8 @@
-import R39DoubleLedger
-import R39P6QOneTwo
+module
+public import R39DoubleLedger
+public import R39P6QOneTwo
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39SelectedRoot

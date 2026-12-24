@@ -1,6 +1,9 @@
-import R39MatchingActual
-import R39MatchingGeometry
-import R39Appendix
+module
+public import R39MatchingActual
+public import R39MatchingGeometry
+public import R39Appendix
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39MatchingClosure
@@ -38,13 +41,17 @@ theorem actual_seven_matching_no
     tag_marker R u v e sym tri hm w i b
   have hext (i : Fin 7) (b : Bool) :
       (Finset.univ.filter (fun w => s w i = some b)).card = 6 := by
-    simpa only [hmark] using endpoint_external_six R u v e huv heu hev hroots sym hmatch h8 (i,!b)
+    simp only [hmark]
+    change (Finset.univ.filter (fun w : W => R w.val (e (i,!b)))).card = 6
+    exact endpoint_external_six R u v e huv heu hev hroots sym hmatch h8 (i,!b)
   have hside (i : Fin 7) : R u (e (i,false)) ∧ R v (e (i,true)) :=
     ⟨(sym _ _).mp ((hroots (i,false)).1.mpr rfl),
      (sym _ _).mp ((hroots (i,true)).2.mpr rfl)⟩
   have hsides (w : W) (b : Bool) :
       (Finset.univ.filter (fun i => s w i = some b)).card ≤ 3 := by
-    simpa only [hmark] using side_card_cap R u v e hside hcap w (!b)
+    simp only [hmark]
+    change (Finset.univ.filter (fun i : Fin 7 => R w.val (e (i,!b)))).card ≤ 3
+    exact side_card_cap R u v e hside hcap w (!b)
   have hshared : ∀ w z : W, w ≠ z → ∀ f, Selector (s w) f → Selector (s z) f →
       red w z ∧ ∀ i, s w i=none ∨ s z i=none := by
     intro w z hn f hw hz

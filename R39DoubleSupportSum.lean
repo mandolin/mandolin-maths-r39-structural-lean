@@ -1,4 +1,7 @@
-import R39DoubleLedger
+module
+public import R39DoubleLedger
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39DoubleLedger

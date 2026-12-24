@@ -1,5 +1,8 @@
-import R39MuStraight
-import Mathlib.Data.Fin.SuccPred
+module
+public import R39MuStraight
+public import Mathlib.Data.Fin.SuccPred
+@[expose] public section
+
 
 namespace R39MuP3
 open R39MuNames R39LowClassification R39MuStraight

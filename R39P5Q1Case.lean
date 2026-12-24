@@ -1,6 +1,9 @@
-import R39P5Q1FullBoth
-import R39P5PathTargets
-import R39P6Q1MissingT
+module
+public import R39P5Q1FullBoth
+public import R39P5PathTargets
+public import R39P6Q1MissingT
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot R39StarTop

@@ -1,11 +1,14 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fintype.BigOperators
-import Mathlib.Data.Finset.Card
-import Mathlib.Data.Finset.Powerset
-import Mathlib.Data.Fintype.EquivFin
-import Mathlib.Data.Fintype.Pi
-import Mathlib.Tactic.NormNum
-import R39Skeleton
+module
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.BigOperators
+public import Mathlib.Data.Finset.Card
+public import Mathlib.Data.Finset.Powerset
+public import Mathlib.Data.Fintype.EquivFin
+public import Mathlib.Data.Fintype.Pi
+public import Mathlib.Tactic.NormNum
+public import R39Skeleton
+@[expose] public section
+
 
 namespace R39Appendix
 open scoped BigOperators
@@ -270,7 +273,11 @@ theorem selector_intersection_card {I : Type*} [Fintype I] [DecidableEq I]
     exact (hd x).elim (Finset.mem_filter.mp hx).2 (Finset.mem_filter.mp hx').2
   have hUnion : (Finset.univ : Finset I).filter (fun i => mergeSelector s t i≠none)=S∪T := by
     ext x
-    cases hx : s x <;> simp [S,T,mergeSelector,hx]
+    rw [Finset.mem_filter, Finset.mem_union]
+    change (_ ∧ _) ↔ (x ∈ S ∨ x ∈ T)
+    dsimp [S,T]
+    rw [Finset.mem_filter, Finset.mem_filter]
+    cases hx : s x <;> simp [mergeSelector,hx]
   have hsum := Finset.card_filter_add_card_filter_not
     (s := (Finset.univ : Finset I)) (fun i => mergeSelector s t i≠none)
   rw [hUnion,Finset.card_union_of_disjoint hdis,Finset.card_univ] at hsum

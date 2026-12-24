@@ -1,6 +1,9 @@
-import R39EightDeg
-import R39EightLayout
-import R39EightGeometry
+module
+public import R39EightDeg
+public import R39EightLayout
+public import R39EightGeometry
+@[expose] public section
+
 
 namespace R39EightCore
 open R39MuNames R39LowClassification R39MuStraight

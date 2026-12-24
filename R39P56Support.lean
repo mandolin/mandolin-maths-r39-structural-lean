@@ -1,4 +1,7 @@
-import R39P56Tags
+module
+public import R39P56Tags
+@[expose] public section
+
 
 namespace R39P56Support
 open R39P56Tags

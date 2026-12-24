@@ -1,5 +1,8 @@
-import R39LowClassification
-import R39MuConnection
+module
+public import R39LowClassification
+public import R39MuConnection
+@[expose] public section
+
 
 namespace R39EightTwoExtras
 open R39LowClassification

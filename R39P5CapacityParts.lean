@@ -1,7 +1,10 @@
-import R39DoubleAuxQ1
-import R39DoubleMissing
-import R39DoubleSupportSum
-import R39P5ActualLedger
+module
+public import R39DoubleAuxQ1
+public import R39DoubleMissing
+public import R39DoubleSupportSum
+public import R39P5ActualLedger
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39DoubleLedger

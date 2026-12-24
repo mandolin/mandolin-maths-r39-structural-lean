@@ -1,4 +1,7 @@
-import R39EightBadActual
+module
+public import R39EightBadActual
+@[expose] public section
+
 
 namespace R39EightReduce
 open R39MuNames R39LowClassification R39MuStraight R39EightEnv R39EightTwoExtras R39EightCapacities

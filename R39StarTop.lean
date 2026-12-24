@@ -1,5 +1,8 @@
-import R39StarPairReal
-import R39StarP4Actual2
+module
+public import R39StarPairReal
+public import R39StarP4Actual2
+@[expose] public section
+
 
 namespace R39StarTop
 open R39LowClassification R39EightTwoExtras R39MuNames R39MuStraight

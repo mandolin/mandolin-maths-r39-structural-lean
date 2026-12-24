@@ -1,6 +1,9 @@
-import R39ActualFiveCount
-import R39ActualFourRows
-import R39Tau
+module
+public import R39ActualFiveCount
+public import R39ActualFourRows
+public import R39Tau
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39RootBudget R39RootActual R39CrossActual R39Range
 variable {V : Type} [Fintype V] [LinearOrder V]

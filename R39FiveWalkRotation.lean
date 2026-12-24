@@ -1,5 +1,8 @@
-import R39Q2ActualW4
-import Mathlib.Tactic.FinCases
+module
+public import R39Q2ActualW4
+public import Mathlib.Tactic.FinCases
+@[expose] public section
+
 namespace R39DoubleLedger
 variable {V : Type} [Fintype V] [LinearOrder V]
 variable (R : V → V → Prop) [DecidableRel R]

@@ -1,5 +1,8 @@
-import R39MatchingActual
-import R39SmallShapes
+module
+public import R39MatchingActual
+public import R39SmallShapes
+@[expose] public section
+
 
 namespace R39MuCapacity
 variable {V : Type*} [Fintype V] [DecidableEq V]

@@ -1,4 +1,7 @@
-import R39Q2TwoRows
+module
+public import R39Q2TwoRows
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot
 open R39LayerThree R39StarTop R39RootActual R39CrossActual R39RootBudget R39Skeleton

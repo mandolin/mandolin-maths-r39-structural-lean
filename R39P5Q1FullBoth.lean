@@ -1,5 +1,8 @@
-import R39P5CapacityParts
-import R39Q1FullBoth
+module
+public import R39P5CapacityParts
+public import R39Q1FullBoth
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39P56Bind R39SelectedRoot
 variable {V : Type} [Fintype V] [LinearOrder V]

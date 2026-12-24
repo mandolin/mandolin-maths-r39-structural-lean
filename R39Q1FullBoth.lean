@@ -1,5 +1,8 @@
-import R39P6Q1ActualTemplate
-import R39Q1AuxAtMostOne
+module
+public import R39P6Q1ActualTemplate
+public import R39Q1AuxAtMostOne
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39P56Bind R39SelectedRoot

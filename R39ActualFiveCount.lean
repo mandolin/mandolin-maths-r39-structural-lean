@@ -1,4 +1,7 @@
-import R39FiveWalkRotation
+module
+public import R39FiveWalkRotation
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39RootBudget R39LayerThree R39RootActual R39CrossActual R39Skeleton

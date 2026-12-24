@@ -1,5 +1,8 @@
-import R39P5Capacity
-import R39P56Singleton
+module
+public import R39P5Capacity
+public import R39P56Singleton
+@[expose] public section
+
 
 namespace R39P5Middle
 open R39P56Tags R39P56Support

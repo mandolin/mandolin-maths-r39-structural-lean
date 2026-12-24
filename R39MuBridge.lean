@@ -1,6 +1,9 @@
-import R39SixHall
-import R39ActualSixIndex
-import R39LowClassification
+module
+public import R39SixHall
+public import R39ActualSixIndex
+public import R39LowClassification
+@[expose] public section
+
 
 namespace R39MuBridge
 open R39ActualSixIndex R39LowClassification

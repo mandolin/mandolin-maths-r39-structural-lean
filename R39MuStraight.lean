@@ -1,6 +1,9 @@
-import R39MuIndexedCore
-import R39MuCapacity
-import R39MatchingClosure
+module
+public import R39MuIndexedCore
+public import R39MuCapacity
+public import R39MatchingClosure
+@[expose] public section
+
 
 namespace R39MuStraight
 open R39MuNames R39LowClassification

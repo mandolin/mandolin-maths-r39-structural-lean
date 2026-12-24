@@ -1,4 +1,7 @@
-import R39CapacitySlotTag
+module
+public import R39CapacitySlotTag
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39LowClassification R39EightTwoExtras R39BOneOverlap R39StarSlot

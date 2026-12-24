@@ -1,5 +1,8 @@
-import R39P56Support
-import Mathlib.Data.Fintype.BigOperators
+module
+public import R39P56Support
+public import Mathlib.Data.Fintype.BigOperators
+@[expose] public section
+
 
 namespace R39TenDouble
 

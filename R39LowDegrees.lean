@@ -1,4 +1,7 @@
-import R39MatchingActual
+module
+public import R39MatchingActual
+@[expose] public section
+
 namespace R39LowDegrees
 open R39MatchingActual
 variable {V : Type*} [Fintype V] [DecidableEq V]

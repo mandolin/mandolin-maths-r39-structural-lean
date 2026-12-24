@@ -1,5 +1,8 @@
-import R39P6QZeroReal
-import R39P5CapacityIn
+module
+public import R39P6QZeroReal
+public import R39P5CapacityIn
+@[expose] public section
+
 namespace R39SelectedRoot
 open R39StarTop R39P56Root R39P56Tags R39P56RootEntry R39P56Singleton
 open R39LowClassification R39MuNames
@@ -78,9 +81,9 @@ theorem actual_p5_qzero_impossible (u v : V) (P : ActualP5Capacity R u v)
     obtain ⟨s,rfl⟩ := (P.left x).mp hx
     have coverA (s : Slot) (H : s=P.p ∨ s=P.q ∨ s=P.t) : ∃ i, a i=P.E (s,false) := by
       rcases H with rfl|rfl|rfl
-      · exact ⟨0,by simp [a,aSlot]⟩
-      · exact ⟨1,by simp [a,aSlot]⟩
-      · exact ⟨2,by simp [a,aSlot]⟩
+      · exact ⟨0,by simp [a,aSlot] <;> rfl⟩
+      · exact ⟨1,by simp [a,aSlot] <;> rfl⟩
+      · exact ⟨2,by simp [a,aSlot] <;> rfl⟩
     cases s with
     | none =>
       right
@@ -100,7 +103,10 @@ theorem actual_p5_qzero_impossible (u v : V) (P : ActualP5Capacity R u v)
       obtain ⟨i,hi⟩ := coverS j hj hk'
       exact Or.inl ⟨i,congrArg (fun k : Fin 6 => P.E (some k,false)) hi⟩
   · exact (P.T _).mpr ⟨P.i,rfl⟩
-  · simpa [a,aSlot] using P.double1
+  · have h0 : a 0 = P.E (P.p,false) := by rfl
+    have h1 : a 1 = P.E (P.q,false) := by rfl
+    rw [h0,h1]
+    with_unfolding_all exact P.double1
 
 #print axioms actual_p5_qzero_impossible
 end R39SelectedRoot

@@ -1,4 +1,7 @@
-import R39ActualLabels
+module
+public import R39ActualLabels
+@[expose] public section
+
 namespace R39Range
 open scoped BigOperators
 open R39RootActual R39RootBudget R39CrossActual
@@ -44,9 +47,9 @@ theorem cross_label_at_most_four (r : V)
   have hT : Fintype.card T=18+actualLabel R r x := by
     dsimp [T]
     rw [Fintype.card_subtype]
-    exact actual_retained_card (inside R r) x (actualLabel R r x) (irr x.val)
+    convert actual_retained_card (inside R r) x (actualLabel R r x) (irr x.val)
       (actual_root_black_card R r h36 (irr r) (reg r))
-      (actual_degree_add_label R r sym reg x)
+      (actual_degree_add_label R r sym reg x) using 1 <;> congr 1 <;> ext y <;> rw [Finset.mem_filter, Finset.mem_filter] <;> rfl
   by_contra! H
   have hc : Fintype.card (Fin 23) ≤ Fintype.card T := by
     rw [Fintype.card_fin,hT]

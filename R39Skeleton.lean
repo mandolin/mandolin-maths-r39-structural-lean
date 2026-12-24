@@ -1,5 +1,8 @@
-import R39ActualLabels
-import Mathlib.Tactic.NormNum
+module
+public import R39ActualLabels
+public import Mathlib.Tactic.NormNum
+@[expose] public section
+
 namespace R39Skeleton
 open scoped BigOperators
 open R39RootActual R39RootBudget R39CrossActual

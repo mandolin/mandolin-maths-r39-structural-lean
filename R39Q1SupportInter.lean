@@ -1,5 +1,8 @@
-import R39P6CapacityParts
-import R39P56Bind
+module
+public import R39P6CapacityParts
+public import R39P56Bind
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39DoubleLedger

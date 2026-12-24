@@ -1,5 +1,8 @@
-import Mathlib.Algebra.Order.BigOperators.Group.Finset
-import Mathlib.Data.Fintype.BigOperators
+module
+public import Mathlib.Algebra.Order.BigOperators.Group.Finset
+public import Mathlib.Data.Fintype.BigOperators
+@[expose] public section
+
 open scoped BigOperators
 namespace R39RootBudget
 variable {V : Type} [Fintype V] [DecidableEq V]

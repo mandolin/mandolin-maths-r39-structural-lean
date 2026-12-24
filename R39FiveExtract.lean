@@ -1,4 +1,7 @@
-import R39FiveAdj
+module
+public import R39FiveAdj
+@[expose] public section
+
 
 namespace R39FiveShapes
 open R39Appendix

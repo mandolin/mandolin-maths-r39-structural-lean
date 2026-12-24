@@ -1,6 +1,9 @@
-import R39P6CapacityIn
-import R39P56Singleton
-import R39PinnedFinsetSort
+module
+public import R39P6CapacityIn
+public import R39P56Singleton
+public import R39PinnedFinsetSort
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39StarTop R39P56Root R39P56Tags R39P56RootEntry R39P56Singleton

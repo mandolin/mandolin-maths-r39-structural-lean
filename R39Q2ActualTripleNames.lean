@@ -1,4 +1,7 @@
-import R39Q2TripleNames
+module
+public import R39Q2TripleNames
+@[expose] public section
+
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot
 open R39LayerThree R39StarTop R39RootActual R39CrossActual R39RootBudget R39Skeleton
@@ -85,7 +88,7 @@ theorem actual_p6_q2_triple_names (u v : V) (C : ActualP6Capacity R u v)
     rw [l1] at H
     exact H
   obtain ⟨_,w0,w1,w2,ny,ndd,n12,n01,n02,n0y,n0d,n1y,n1d,n2y,n2d,roster⟩ :=
-    q2_name_triples E l z r s y d (fun x w => sym x.val w.val) (fun x => irr x.val) X1 rz sz nrs dz dr ds hy hd nd noYD redRY l3 rest
+    q2_name_triples E l z r s y d (fun x w => sym x.val w.val) (fun x => irr x.val) (by have he : (fun a b : RootBlack R u => Subtype.instDecidableEq a b) = (fun a b : RootBlack R u => LinearOrder.toDecidableEq a b) := Subsingleton.elim _ _; rw [← he]; exact X1) rz sz nrs dz dr ds hy hd nd noYD redRY l3 rest
   have e0 : w0∈(layer l 3).filter (fun x => E x d) := by rw [ndd]; simp
   have e1 : w1∈(layer l 3).filter (fun x => E x y) := by rw [ny]; simp
   have e2 : w2∈(layer l 3).filter (fun x => E x y) := by rw [ny]; simp

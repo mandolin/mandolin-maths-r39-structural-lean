@@ -1,5 +1,8 @@
-import R39EightOverlap
-import R39LowDegrees
+module
+public import R39EightOverlap
+public import R39LowDegrees
+@[expose] public section
+
 
 namespace R39EightDeg
 open R39MuNames R39LowClassification R39MatchingActual R39EightCapacities

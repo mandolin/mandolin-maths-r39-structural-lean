@@ -1,4 +1,7 @@
-import R39Q2ActualW4
+module
+public import R39Q2ActualW4
+@[expose] public section
+
 open scoped BigOperators
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support R39P56Root R39SelectedRoot R39StarTop
@@ -46,7 +49,7 @@ theorem actual_p6_mu_reverse_orientation (u v : V) (C : ActualP6Capacity R u v) 
   have tEq : T=(Finset.univ : Finset (Fin 6)).map emb := by
     ext x
     rw [C.T x]
-    simp [emb]
+    simp [emb] <;> rfl
   have hne (i j : Fin 6) (h : i≠j) : C.E (some i,false)≠C.E (some j,false) := by
     intro H
     exact h (Option.some.inj (congrArg (fun a : R39MuNames.Vert => a.1) (C.E.injective H)))

@@ -1,4 +1,7 @@
-import R39EightMaster
+module
+public import R39EightMaster
+@[expose] public section
+
 
 namespace R39BOneOverlap
 open R39MuStraight R39LowClassification R39EightTwoExtras

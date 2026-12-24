@@ -1,5 +1,8 @@
-import R39P6QOneTwo
-import R39LayerThree
+module
+public import R39P6QOneTwo
+public import R39LayerThree
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39SelectedRoot

@@ -1,4 +1,7 @@
-import R39P56Bind
+module
+public import R39P56Bind
+@[expose] public section
+
 
 namespace R39P5Capacity
 

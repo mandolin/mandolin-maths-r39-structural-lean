@@ -1,4 +1,7 @@
-import R39P6Q1MissingT
+module
+public import R39P6Q1MissingT
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support

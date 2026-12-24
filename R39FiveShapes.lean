@@ -1,4 +1,7 @@
-import R39LayerThreeEdges
+module
+public import R39LayerThreeEdges
+@[expose] public section
+
 
 namespace R39FiveShapes
 open R39Appendix

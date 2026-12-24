@@ -1,5 +1,8 @@
-import R39CapacitySlotTag
-import R39LowRootP56
+module
+public import R39CapacitySlotTag
+public import R39LowRootP56
+@[expose] public section
+
 
 namespace R39SelectedRoot
 open R39StarTop R39P56Support R39P56Root R39P56Tags R39BOneOverlap
@@ -59,11 +62,11 @@ theorem actual_p6_capacity_input (u v : V)
   refine ⟨⟨E,i,j,k,⟨hij,hik,hjk⟩,z,rfl,⟨hn,huz,hzv,huq⟩,hsetup,hA,?_,?_,?_,?_⟩⟩
   · intro x
     rw [T]
-    simp [Finset.mem_map]
+    simp [Finset.mem_map] <;> rfl
   · rw [tagCol,colj]
-    simp [leftEmbedding]
+    simp [leftEmbedding] <;> rfl
   · rw [tagCol,colk]
-    simp [leftEmbedding]
+    simp [leftEmbedding] <;> rfl
   · intro x hx hx'
     rw [tagCol,cols x hx hx']
     rfl

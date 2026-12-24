@@ -1,4 +1,7 @@
-import R39P56Support
+module
+public import R39P56Support
+@[expose] public section
+
 
 namespace R39DoubleLedger
 open R39P56Tags R39P56Support

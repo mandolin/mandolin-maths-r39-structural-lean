@@ -1,4 +1,7 @@
-import R39P5Capacity
+module
+public import R39P5Capacity
+@[expose] public section
+
 
 namespace R39P5End
 open R39P56Tags R39P56Support

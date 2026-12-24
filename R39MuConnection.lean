@@ -1,4 +1,7 @@
-import R39MuMaster
+module
+public import R39MuMaster
+@[expose] public section
+
 
 namespace R39MuConnection
 open R39RootActual R39RootBudget R39CrossActual R39Skeleton

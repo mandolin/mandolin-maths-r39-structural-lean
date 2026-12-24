@@ -1,4 +1,7 @@
-import R39Q2MissingCenter
+module
+public import R39Q2MissingCenter
+@[expose] public section
+
 namespace R39DoubleLedger
 open scoped Classical
 open R39P56Tags R39P56Support R39P56Root R39P56Singleton R39SelectedRoot

@@ -1,4 +1,7 @@
-import R39TenDouble
+module
+public import R39TenDouble
+@[expose] public section
+
 
 namespace R39P56Zero
 open R39P56Support R39P56Tags

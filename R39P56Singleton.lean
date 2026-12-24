@@ -1,4 +1,7 @@
-import R39P56RootEntry
+module
+public import R39P56RootEntry
+@[expose] public section
+
 
 namespace R39P56Singleton
 open R39P56Root R39P56Rows R39P56Tags

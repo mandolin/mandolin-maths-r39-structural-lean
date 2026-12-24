@@ -1,5 +1,8 @@
-import R39Q1SupportInter
-import R39P6NumericBranches
+module
+public import R39Q1SupportInter
+public import R39P6NumericBranches
+@[expose] public section
+
 
 open scoped BigOperators
 namespace R39DoubleLedger
